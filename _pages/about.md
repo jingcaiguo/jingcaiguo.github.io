@@ -25,7 +25,7 @@ Hi there👋! This is Jingcai (JC), a Tenure-Track Assistant Professor with [Dep
 👈👈 ***<font color="Crimson">Click for more information</font>***
 
 ***<font color="Crimson">Opening</font>***: we are always looking for self-motivated **PhD Students**, **Postdoctoral Researchers**, and **Research Assistants** to work and have fun together on multiple research projects. Drop me an email (<jc-jingcai.guo@polyu.edu.hk>) with your complete CV & supporting documents if you are interested. Candidates with strong programming and mathematics backgrounds are preferred. **Visiting Students/Researchers** (remote/onsite) are also welcome!<br>
-*<font color="Crimson">Due to the high volume of inquiries, we apologize that <font style="background: #FF00BB">we cannot reply to every inquiry email that was not potentially matched</font>.</font>*
+👉👉 *<font color="Crimson">Due to the high volume of inquiries, we apologize that we cannot reply to every inquiry email that was not potentially matched.</font>*
 
 
 <!-- <span class='anchor' id='grants'></span>

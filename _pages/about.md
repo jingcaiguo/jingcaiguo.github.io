@@ -92,6 +92,34 @@ Hi there👋! This is Jingcai (JC), a Tenure-Track Assistant Professor with the 
 
 ![Static Badge](https://img.shields.io/badge/APPs-DAA520) **-** **Derivative/Related** **<font color="Crimson">Applications</font>**
 
+***<font size=5>--2027--</font>***
+
+***
+
+- ![Static Badge](https://img.shields.io/badge/Capability-00FF7F) **-** Scalable Information Flow Distillation for Large Multimodal Language Models,<br>
+Z. Rao, X. Jiang, Y. Chen, M. Li, T. Wang, **<font size=4>J. Guo<sup>#</sup></font>**,<br>
+*International Conference on Learning Representations* (**<font color="Crimson">ICLR</font>**), 2027.
+
+- ![Static Badge](https://img.shields.io/badge/APPs-DAA520) **-** CyberClear: A Benchmark for LLM Agent Systems on APT Attack Chain Provenance,<br>
+Q. Chen, F. Huo, H. Shen, **<font size=4>J. Guo</font>**, S. Li, G. Cheng,<br>
+*International Conference on Learning Representations* (**<font color="Crimson">ICLR</font>**), 2027.
+
+- ![Static Badge](https://img.shields.io/badge/Data-8A2BE2) **-** Intrinsic Alignment by Generation: Monocular Hand–Object Reconstruction via Interaction Scaffolds,<br>
+J. Gong, Z. Wang, X. Wang, T. Xu, B. Ren, **<font size=4>J. Guo</font>**, S. Khan, N. Sebe, M. Liu,<br>
+*International Conference on Learning Representations* (**<font color="Crimson">ICLR</font>**), 2027.
+
+- ![Static Badge](https://img.shields.io/badge/APPs-DAA520) **-** Variational Causal Intervention for Mirror Perception,<br>
+M. Zha, Y. Pei, X. Wu, X. Jiang, P. Wang, **<font size=4>J. Guo<sup>#</sup></font>**,<br>
+*AAAI Conference on Artificial Intelligence* (**<font color="Crimson">AAAI</font>**), 2027.
+
+- ![Static Badge](https://img.shields.io/badge/Capability-00FF7F) **-** OPTD: On-Policy Transition Distillation with Consistency-Guided Adaptive Compression for Few-Step Diffusion Language Models,<br>
+X. Lu, H. Zhang, S. Guo, J. Zhang, X. Pang, J. Liu, H. Li, B. Gu, H. Che, **<font size=4>J. Guo</font>**, S. Guo,<br>
+*AAAI Conference on Artificial Intelligence* (**<font color="Crimson">AAAI</font>**), 2027.
+
+- ![Static Badge](https://img.shields.io/badge/APPs-DAA520) **-** Reliable Human Pose Estimation with Diffusion-Enhanced Sparse IMUs,<br>
+Q. Jia, X. Xie, S. Chen, X. Liu, X. Tao, X. Tong, Z. Gong, J**<font size=4>J. Guo</font>**, K. Li,<br>
+*IEEE Transactions on Mobile Computing* (**<font color="Crimson">TMC</font>**), 2027.
+
 ***<font size=5>--2026--</font>***
 
 ***

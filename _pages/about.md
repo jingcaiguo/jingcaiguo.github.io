@@ -548,6 +548,7 @@ J. Zhang, S. Guo, X. Ma, W. Xu, Q. Zhou, **<font size=4>J. Guo</font>**, Z. Hong
 
 - **Senior Area Chair:** International Joint Conference on Artificial Intelligence (**IJCAI** 2027)
 - **Area Chair:** International Conference on Machine Learning (**ICML** 2027)
+- **Area Chair:** ACM International Conference on Multimedia (**ACM-MM** 2027)
 - **Area Chair:** International Conference on Learning Representations (**ICLR** 2027)
 - **Area Chair/SPC:** Annual AAAI Conference on Artificial Intelligence (**AAAI** 2027)
 - **Area Chair:** Annual Conference on Neural Information Processing Systems (**NeurIPS** 2026)

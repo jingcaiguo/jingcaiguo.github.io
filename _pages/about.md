@@ -92,6 +92,7 @@ Hi there👋! This is Jingcai (JC), a Tenure-Track Assistant Professor with the 
 
 ![Static Badge](https://img.shields.io/badge/APPs-DAA520) **-** **Derivative/Related** **<font color="Crimson">Applications</font>**
 
+
 ***<font size=5>--2027--</font>***
 
 ***

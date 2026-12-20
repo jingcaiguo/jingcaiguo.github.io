@@ -118,7 +118,7 @@ X. Lu, H. Zhang, S. Guo, J. Zhang, X. Pang, J. Liu, H. Li, B. Gu, H. Che, **<fon
 *AAAI Conference on Artificial Intelligence* (**<font color="Crimson">AAAI</font>**), 2027.
 
 - ![Static Badge](https://img.shields.io/badge/APPs-DAA520) **-** Reliable Human Pose Estimation with Diffusion-Enhanced Sparse IMUs,<br>
-Q. Jia, X. Xie, S. Chen, X. Liu, X. Tao, X. Tong, Z. Gong, J**<font size=4>J. Guo</font>**, K. Li,<br>
+Q. Jia, X. Xie, S. Chen, X. Liu, X. Tao, X. Tong, Z. Gong, **<font size=4>J. Guo</font>**, K. Li,<br>
 *IEEE Transactions on Mobile Computing* (**<font color="Crimson">TMC</font>**), 2027.
 
 ***<font size=5>--2026--</font>***

@@ -238,6 +238,11 @@ Y. Shao, D. Lin, M. Yan, et al., **<font size=4>J. Guo<sup>#</sup></font>**,<br>
 D. Liu, H. So, H. Chen, J. Li, S. Wang, M. Wang, **<font size=4>J. Guo</font>**,<br>
 *AAAI Conference on Artificial Intelligence* (**<font color="Crimson">AAAI</font>**), 2026.
 
+- ![Static Badge](https://img.shields.io/badge/APPs-DAA520) **-** CRF-LLM: A Multi-Granularity Collaborative Reasoning Framework for Pediatric Pneumonia Assessment,<br>
+H, Sun, H. Yu, P. Wang, X. Li, J. Yao, K. Wang, W. Ye, **<font size=4>J. Guo</font>**, X. Cao,<br>
+*International Conference on Large Models and Artificial General Intelligence* (**<font color="Crimson">LMAGI</font>**), 2026.<br>
+(<font color="Crimson">Best Paper Award</font>)
+
 - ![Static Badge](https://img.shields.io/badge/APPs-DAA520) **-** STAR++: Region-aware Conditional Semantics via Interpretable Side Information for Zero-Shot Skeleton Action Recognition,<br>
 Y. Chen, **<font size=4>J. Guo<sup>#</sup></font>**, M. Li, Z. Rao, S. Guo,<br>
 *IEEE Transactions on Circuits and Systems for Video Technology* (**<font color="Crimson">TCSVT</font>**), 2026.
